@@ -19,6 +19,7 @@ no_of_guess++;
         if (guess < random) {
             printf("Guess larger number, \n");
             } else if (guess > random) {
+                printf("Guess smaller number, \n");
             } else {
              printf("Congralutions !you have sucessfully guessed the number in %d attempts", no_of_guess);
              }
